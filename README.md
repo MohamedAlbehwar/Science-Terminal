@@ -1,4 +1,3 @@
-```markdown
 # >_ Science Terminal 🚀
 
 Welcome to the official repository for the **Science Terminal** YouTube channel! 
@@ -21,10 +20,9 @@ The repository is organized by episodes. Inside each episode's directory, you wi
 To follow along with the tutorials on your local machine:
 
 1. **Clone the repository:**
+
 ```bash
 git clone [https://github.com/MohamedAlbehwar/Science-Terminal.git](https://github.com/MohamedAlbehwar/Science-Terminal.git)
-```
-
 ```
 
 2. **Open your environment:** Launch Jupyter Notebook or open the folder in VS Code.
@@ -47,5 +45,3 @@ git clone [https://github.com/MohamedAlbehwar/Science-Terminal.git](https://gith
 ---
 
 *If you find this repository helpful, don't forget to give it a ⭐!*
-
-```
