@@ -21,8 +21,9 @@ The repository is organized by episodes. Inside each episode's directory, you wi
 To follow along with the tutorials on your local machine:
 
 1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/MohamedAlbehwar/Science-Terminal.git](https://github.com/MohamedAlbehwar/Science-Terminal.git)
+```bash
+git clone [https://github.com/MohamedAlbehwar/Science-Terminal.git](https://github.com/MohamedAlbehwar/Science-Terminal.git)
+```
 
 ```
 
