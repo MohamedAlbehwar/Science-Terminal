@@ -37,10 +37,10 @@ git clone [https://github.com/MohamedAlbehwar/Science-Terminal.git](https://gith
 
 ## 🔗 Connect & Support
 
-* [📺 Subscribe to Science Terminal](https://www.google.com/search?q=https://www.youtube.com/%40Science_Terminal)
-* [💼 Let's connect on LinkedIn](https://www.google.com/search?q=https://www.linkedin.com/in/mohamed-fathy224/)
-* [💬 Facebook](https://www.google.com/search?q=https://www.facebook.com/mohamedfathy224/)
-* [📧 Email](https://www.google.com/search?q=mailto%3Amohamed.fathy.22407%40gmail.com)
+* [📺 Subscribe to Science Terminal](https://www.youtube.com/@Science_Terminal)
+* [💼 Let's connect on LinkedIn](https://www.linkedin.com/in/mohamed-fathy224/)
+* [💬 Facebook](https://www.facebook.com/mohamedfathy224/)
+* [📧 Email](mailto:mohamed.fathy.22407@gmail.com)
 
 ---
 
